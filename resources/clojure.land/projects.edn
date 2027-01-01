@@ -7874,7 +7874,7 @@
   :url "https://github.com/seancorfield/logging4j2"
   :platforms #{"clj"}
   :key :seancorfield/logging4j2
-  :group-id "com.github.seancorfield"
+  :group-id "org.corfield"
   :artifact-id "logging4j2"
   :tags #{"logging"}}
  {:name "next-jdbc"
